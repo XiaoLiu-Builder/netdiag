@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netdiag"
+version = "0.1.0"
+description = "DNS, TCP port and HTTP connectivity diagnostics from the command line, offline-friendly."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+keywords = ["network", "diagnostics", "dns", "cli", "tcp", "http"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.scripts]
+netdiag = "netdiag.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
